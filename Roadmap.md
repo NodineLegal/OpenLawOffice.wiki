@@ -1,31 +1,32 @@
 Development is broken into milestones
+Complete indicates working in our development environment.  Please note, we do not intend complete to mean tested or that it is even in its final form.  Please report issues.
 
 0.1 
-* ReST Interface
-* Facility
- * Logging
- * Error handling
- * Communications
-* Security
- * Areas
-     * Create
-     * Edit
-     * Disable
-     * Manage related ACLs
- * ACLs
-     * Create
-     * Edit
-     * Users
-     * Create
-     * Edit
-     * Disable
-     * Manage related ACLs
- * Authentication
- * Authorization
+* ReST Interface - complete
+* Facility - complete
+ * Logging - complete
+ * Error handling - complete
+ * Communications - complete
+* Security - complete
+ * Areas - complete
+     * Create - complete
+     * Edit - complete
+     * Disable - complete
+     * Manage related ACLs - complete
+ * ACLs - complete
+     * Create - complete
+     * Edit - complete
+     * Users - complete
+     * Create - complete
+     * Edit - complete
+     * Disable - complete
+     * Manage related ACLs - complete
+ * Authentication - complete
+ * Authorization - complete
 * Matters
- * Create
- * Edit
- * Categorized tagging
+ * Create - complete
+ * Edit - complete
+ * Categorized tagging - complete
  * Manage related users
  * Manage access rights - secured resource
 
