@@ -27,7 +27,7 @@ Complete indicates working in our development environment.  Please note, we do n
  * Create - complete
  * Edit - complete
  * Categorized tagging - complete
- * Manage related users
+ * Manage related users - complete
  * Manage access rights - secured resource
 
 
