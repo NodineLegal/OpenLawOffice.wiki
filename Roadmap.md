@@ -29,6 +29,7 @@ Complete indicates working in our development environment.  Please note, we do n
  * Categorized tagging - complete
  * Manage related users - complete
  * Manage access rights - secured resource
+* Web Interface
 
 
 0.2 - CRM
