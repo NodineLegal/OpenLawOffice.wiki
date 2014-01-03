@@ -1,5 +1,3 @@
-# Design of Disabling a Matter
-
 ## Background
 We do not delete objects from the data store, we simply disable them.  Disabling serves to make the object unavailable to users.  They will remain available to tools capable of accessing the data store.  This allows for system administrators, that actually know what they are doing, to delete the object(s) while preserving audit controls on disabled objects.
 
