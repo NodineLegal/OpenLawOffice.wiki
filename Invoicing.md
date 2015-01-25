@@ -54,3 +54,13 @@ Invoice (inherits core)
 * Subtotal money
 * TaxAmount money
 * Total money
+
+ExpenseMatter (inherits core)
+* Id uuid
+* Matter uuid
+* Expense uuid
+
+FeeMatter (inherits core)
+* Id uuid
+* Matter uuid
+* Fee uuid
