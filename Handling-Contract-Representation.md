@@ -4,4 +4,18 @@ From the user perspective these groups should be able to have matters associated
 
 This will also demand review of the current relationship between an invoice and a matter.  Currently, there is no direct relationship between an invoice and a matter.  Although, under the current system, it makes sense that an invoice would have a 1:1 relationship with a matter as the invoice could just incorporate much of the same coding and layout of the timesheets.  This 1:1 relationship model could be adopted even when using the billing by groupings, it would just necessitate an invoice for each matter.  The difficulty would come in determining how to apply an amount due.  Would it be on a "master" invoice or split between them all?  The easier solution is to have one invoice per billing group.
 
-Use case: The city of "C" pays attorney "A" $2000 per month to handle its defense docket.  A ...
+Use case: The city of "C" pays attorney "A" $2000 per month to handle it's indigent defense docket.  A creates a billing group "BG" to which all matters are assigned as applicable under the contract.  A configures the billing interval for the BG.  The BG then appears when necessary, as necessary under billing.  When billed, the invoice is generated for the BG without details of times.  A may select to prepare an entire listing of timesheets or simply a summary to accompany the invoice.
+
+Below are some examples from the Azure SDK modeling job recurrence:
+
+JobRecurrence - https://github.com/Azure/azure-sdk-for-net/blob/master/src/SchedulerManagement/Generated/Models/JobRecurrence.cs
+
+JobRecurrenceFrequency - https://github.com/Azure/azure-sdk-for-net/blob/master/src/SchedulerManagement/Generated/Models/JobRecurrenceFrequency.cs
+
+JobRecurrenceSchedule - https://github.com/Azure/azure-sdk-for-net/blob/master/src/SchedulerManagement/Generated/Models/JobRecurrenceSchedule.cs
+
+JobScheduleDay - https://github.com/Azure/azure-sdk-for-net/blob/master/src/SchedulerManagement/Generated/Models/JobScheduleDay.cs
+
+JobScheduleMonthlyOccurrence - https://github.com/Azure/azure-sdk-for-net/blob/master/src/SchedulerManagement/Generated/Models/JobScheduleMonthlyOccurrence.cs
+
+
